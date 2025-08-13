@@ -16,7 +16,7 @@ import java.time.format.DateTimeFormatter;
 
 @Component
 public class TransferLogger {
-    private static final String LOG_FILE = "logs/transfer.log";
+    private static final String LOG_FILE = "src/main/resources/logs/transfer.log";
     private static final DateTimeFormatter DATE_FORMAT =
             DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
 
